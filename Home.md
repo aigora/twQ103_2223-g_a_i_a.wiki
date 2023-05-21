@@ -4,12 +4,39 @@
 
 El objetivo de GAIA es crear un programa accesible para todos los públicos que permita mostrar a todas las personas información y conocimientos básicos sobre los distintos parámetros del agua. A su vez, con este programa podrán conocer los distintos barrios de Madrid.
 
-Al comienzo del programa, se mostrará un banner con el nombre de nuestro proyecto 
+Al comienzo del programa, se mostrará un banner con el nombre de nuestro proyecto
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/banner%20gaia.jpg)
 
 Se imprimirá gracias a una función (código de la función)
-A continuación, el programa nos indicará que debemos registrar un usuario y una contraseña para usar el programa (Captura)
-Ese usuario y contraseña se guardarán en un fichero (Captura) y posteriormente se debe introducir el mismo usuario y la misma contraseña para poder acceder. (Captura) 
-    
-Después el programa preguntará al usuario la información de que barrio quiere consultar dándole a elegir entre Atocha, Embajadores, Malasaña o Lavapiés, así como una opción para volver al menú principal. Una vez seleccionado el barrio, el programa automáticamente imprime por pantalla el fichero con todos los datos para que el usuario pueda verlos, e indicará al usuario qué tipo de operación quiere realizar con estos datos, bien conocer los valores máximos, mínimos o la media así como información acerca de los parámetros. También se incluye una opción para salir en este paso.
 
-Una vez seleccionada la operación, el programa pide al usuario indicar sobre cual de los parámetros se quiere realizar. El resultado se mostrará por pantalla y el programa volverá al menú de selección de operación para que el usuario pueda continuar consultando parámetros o seleccione la opción de salir al menú de selección de barrio.
+
+A continuación, el programa indicará que se debe registrar un usuario y una contraseña para poder empezar a usarlo.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/menu%20registro%20de%20usuarios%20usuario.jpg)
+
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/menu%20registro%20de%20usuarios%20contrase%C3%B1a.jpg)
+
+Ese usuario y contraseña se guardarán en un fichero y aparecerá en la pantalla una confirmación de esto.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/guardado%20de%20uusarios%20fichero%20usuarios.txt.jpg) 
+
+Posteriormente el programa pedirá un  usuario y contraseña para poder iniciar sesión y acceder a todos los datos.
+Debemos introducir el mismo usuario y contraseña que hemos registrado previamente en el menú de registro de usuarios.
+Si el usuario y la contraseña no coincide con lo anteriormente registrado se devolverá por pantalla que el usuario y la contraseña introducidas no es válido.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/usuario%20y%20contrase%C3%B1a%20invalidos%20menu%20inicio%20de%20sesion.jpg)
+
+Por el contrario, si el usuario y la contraseña coinciden, el usuario habrá iniciado sesión correctamente y el programa le dejará acceder a todos los datos de los distintos barrios que están registrados dentro de el mismo.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/usuario%20y%20contrase%C3%B1a%20correctos%20menu%20inicio%20de%20sesion%20.jpg)
+    
+Una vez el usuario ha podido acceder al programa, se le mostraran distintos barrios y debe elegir cual de ellos es sobre el que quiere consultar información.  Se le dará a elegir entre Atocha, Embajadores, Malasaña o Lavapiés, así como una opción para volver al menú principal. 
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/barrios%20disponibles%20para%20consultar%20datos.jpg)
+
+Una vez seleccionado el barrio, el programa automáticamente imprime por pantalla el fichero con todos los datos para que el usuario pueda verlos. Además le dará la opción de elegir que tipo de operación desea realizar con estos datos del fichero. Las diferentes opciones son conocer los valores máximos, mínimos o la media así como información acerca de los parámetros. También se incluye una opción para salir en este paso.
+En este caso pondremos que el usuario elige información acerca del parámetro.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/ejemplo%20atocha%2C%20fichero%20y%20seleccion%20de%20opcion.jpg)
+
+Una vez seleccionada la operación, el programa pide al usuario indicar sobre cual de los parámetros se quiere realizar. En este caso pondremos que el usuario elige pH.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/seleccionada%20opcion%20y%20seleccion%20parametro%20a%20medir.jpg)
+
+El resultado se mostrará por pantalla.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/info%20ph%20y%20return%20a%20seleccion%20de%20opcion%20atocha.jpg)
+
+Después el programa volverá al menú de selección de operación para que el usuario pueda continuar consultando parámetros o seleccione la opción de salir al menú de selección de barrio.
