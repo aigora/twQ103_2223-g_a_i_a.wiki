@@ -6,7 +6,7 @@
 El objetivo de GAIA es crear un programa accesible para todos los públicos que permita mostrar a todas las personas información y conocimientos básicos sobre los distintos parámetros del agua. A su vez, con este programa podrán conocer los distintos barrios de Madrid.
 
 ### DIAGRAMA DE FLUJO
-
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/diagrama%20flujo.png)
 
 ### PRESENTACIÓN DE NUESTRO PROGRAMA
 Al comienzo del programa, se mostrará un banner con el nombre de nuestro proyecto
