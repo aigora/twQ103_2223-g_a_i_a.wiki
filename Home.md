@@ -11,7 +11,7 @@ El objetivo de GAIA es crear un programa accesible para todos los públicos que 
 Al comienzo del programa, se mostrará un banner con el nombre de nuestro proyecto
 ![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/banner%20gaia.jpg)
 
-Se imprimirá gracias a una función (código de la función)
+Se imprimirá gracias a una función `void printfBanner()`
 
 
 A continuación, el programa indicará que se debe registrar un usuario y una contraseña para poder empezar a usarlo.
