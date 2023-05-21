@@ -23,11 +23,11 @@ Ese usuario y contraseña se guardarán en un fichero y aparecerá en la pantall
 ![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/guardado%20de%20uusarios%20fichero%20usuarios.txt.jpg) 
 
 Posteriormente el programa pedirá un  usuario y contraseña para poder iniciar sesión y acceder a todos los datos.
-Debemos introducir el mismo usuario y contraseña que hemos registrado previamente en el menú de registro de usuarios. La función `int authenticateUser(char *usuario, char *contrasena)` se encargará de ello, devolviendo un 1 en el caso de que las credenciales sean válidas, y un 0 en el caso contrario.
+Debemos introducir el mismo usuario y contraseña que hemos registrado previamente en el menú de registro de usuarios. La función `int authenticateUser(char *usuario, char *contrasena)` se encargará de ello, devolviendo un 1 en el caso de que las credenciales sean válidas.
 Si el usuario y la contraseña no coincide con lo anteriormente registrado se devolverá por pantalla que el usuario y la contraseña introducidas no es válido.
 ![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/usuario%20y%20contrase%C3%B1a%20invalidos%20menu%20inicio%20de%20sesion.jpg)
 
-Por el contrario, si el usuario y la contraseña coinciden, el usuario habrá iniciado sesión correctamente y el programa le dejará acceder a todos los datos de los distintos barrios que están registrados dentro de el mismo.
+Por el contrario, si el usuario y la contraseña coinciden, el usuario habrá iniciado sesión correctamente y el programa le dejará acceder a todos los datos de los distintos barrios que están registrados dentro de el mismo. Comienza el programa introduciendo los datos ya registrados previamente y se ejecuta la funcion `void startingMenu(char * usuario, char * contrasena)` donde ya introduciremos los datos correctos para empezar. 
 ![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/usuario%20y%20contrase%C3%B1a%20correctos%20menu%20inicio%20de%20sesion%20.jpg)
     
 Una vez el usuario ha podido acceder al programa, se le mostraran distintos barrios y debe elegir cual de ellos es sobre el que quiere consultar información.  Se le dará a elegir entre Atocha, Embajadores, Malasaña o Lavapiés, así como una opción para volver al menú principal. 
