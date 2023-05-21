@@ -44,4 +44,26 @@ Una vez seleccionada la operación, el programa pide al usuario indicar sobre cu
 El resultado se mostrará por pantalla.
 ![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/info%20ph%20y%20return%20a%20seleccion%20de%20opcion%20atocha.jpg)
 
-Después el programa volverá al menú de selección de operación para que el usuario pueda continuar consultando parámetros o seleccione la opción de salir al menú de selección de barrio.
+Después el programa volverá al menú de selección de operación para que el usuario pueda continuar consultando otros aspectos de los distintos parámetros o seleccione la opción de salir al menú de selección de barrio.
+
+Si el usuario desea realizar otra operación volverá a seleccionar la opción deseada y después se le dará a elegir el parametro sobre el que quiere realizar dicha operación.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/operacion%20media%20atocha.jpg)
+
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/media%20coliformes%20atocha.jpg)
+
+Si el usuario desea salir de este barrio elegido y consultar otros barrios podrá seleccionar la opción de salir y se le devolverá a la pantalla de los barrios disponibles.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/s%20salir.jpg)
+
+Para consultar otros barrios solo tendrá que seguir el mismo procedimiento que se ha ido mostrando hasta ahora.
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/lavapies.jpg)
+
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/malasa%C3%B1a.jpg)
+
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/embajadores.jpg)
+
+Para finalizar el programa el usuario sólo deberá seleccionar la opción de salir, tanto en el menú donde se muestran todos los datos de cada barrio [s] como en el menú donde se muestran todos los barrios disponibles [0].
+Haciendo esto, el usuario habrá terminado de utilizar el programa y este saldrá de la última pantalla automáticamente .
+![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/final%20programa.jpg)
+
+
+
