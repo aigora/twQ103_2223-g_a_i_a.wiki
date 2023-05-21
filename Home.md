@@ -14,7 +14,7 @@ Al comienzo del programa, se mostrará un banner con el nombre de nuestro proyec
 Se imprimirá gracias a la función `void printfBanner()`
 
 
-A continuación, el programa indicará que se debe registrar un usuario y una contraseña para poder empezar a usarlo. Para ello utilizaremos la función `int userRegister(char *usuario, char * contrasena)` que tiene como parámetros tipo char un usuario y una contraseña, que nos permitirá escribir esos datos en un fichero.
+A continuación, el programa indicará que se debe registrar un usuario y una contraseña para poder empezar a usarlo. Para ello utilizaremos la función `int userRegister(char *usuario, char * contrasena)` que tiene como parámetros de entrada tipo char un usuario y una contraseña. Nos permitirá escribir esos datos en un fichero.
 ![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/menu%20registro%20de%20usuarios%20usuario.jpg)
 
 ![](https://github.com/aigora/twQ103_2223-g_a_i_a/blob/master/Imagenes/menu%20registro%20de%20usuarios%20contrase%C3%B1a.jpg)
